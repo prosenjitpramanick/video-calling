@@ -1,0 +1,11 @@
+[auto-start-peer] Using APP_DIR=/var/www/html/freelancer/repos/peer-calling PORT=4000
+[auto-start-peer] 2026-12-04T23:51:46+05:30 starting npm start
+
+> simple-peer-avchat@1.0.0 start
+> npm run build && PORT=4000 node server.js P
+
+
+> simple-peer-avchat@1.0.0 build
+> browserify src/client.js -o public/bundle.js
+
+sh: 1: browserify: Exec format error
